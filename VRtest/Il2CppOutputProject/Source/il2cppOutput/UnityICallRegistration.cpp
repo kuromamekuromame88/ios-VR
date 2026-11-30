@@ -1090,6 +1090,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Application_get_version_Injected();
 		Register_UnityEngine_Application_get_version_Injected();
 
+		//System.Void UnityEngine.Application::set_targetFrameRate(System.Int32)
+		void Register_UnityEngine_Application_set_targetFrameRate();
+		Register_UnityEngine_Application_set_targetFrameRate();
+
 		//UnityEngine.ApplicationInstallMode UnityEngine.Application::get_installMode()
 		void Register_UnityEngine_Application_get_installMode();
 		Register_UnityEngine_Application_get_installMode();
@@ -4393,6 +4397,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.QualitySettings::set_enableLODCrossFade(System.Boolean)
 		void Register_UnityEngine_QualitySettings_set_enableLODCrossFade();
 		Register_UnityEngine_QualitySettings_set_enableLODCrossFade();
+
+		//System.Void UnityEngine.QualitySettings::set_vSyncCount(System.Int32)
+		void Register_UnityEngine_QualitySettings_set_vSyncCount();
+		Register_UnityEngine_QualitySettings_set_vSyncCount();
 
 		//UnityEngine.ColorSpace UnityEngine.QualitySettings::get_activeColorSpace()
 		void Register_UnityEngine_QualitySettings_get_activeColorSpace();
