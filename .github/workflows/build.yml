@@ -1,4 +1,6 @@
+
 name: IOS向けのIPA生成
+
 on:
   push:
     branches: [ "master" ]
@@ -11,13 +13,34 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: UnityRuntimeの実体を確認
+        run: |
+          FILE="VRtest/Frameworks/UnityRuntime.framework/UnityRuntime.tar.xz"
+
+          if [ ! -f "$FILE" ]; then
+            echo "UnityRuntime.tar.xzが見つかりません"
+            exit 1
+          fi
+
+          echo "UnityRuntime.tar.xzのサイズ:"
+          du -h "$FILE"
+
+          echo "ファイルの種類:"
+          file "$FILE"
+
+          echo "ファイルの先頭:"
+          xxd -l 16 "$FILE"
 
       - name: Xcodeのversion確認
         run: xcodebuild -version
 
       - name: UnityRuntimeのtar解凍
         run: |
-          tar -xJf VRtest/Frameworks/UnityRuntime.framework/UnityRuntime.tar.xz \
+          tar -xJf \
+            VRtest/Frameworks/UnityRuntime.framework/UnityRuntime.tar.xz \
             -C VRtest/Frameworks/UnityRuntime.framework
 
       - name: 初期化
@@ -42,8 +65,10 @@ jobs:
       - name: 署名なしIPAの作成
         run: |
           mkdir -p build/ipa/Payload
+
           brew install tree
           tree
+
           cp -R \
             build/Unity-iPhone.xcarchive/Products/Applications/MyVRGame.app \
             build/ipa/Payload/
