@@ -1,2 +1,2 @@
-VRtest/Data/sharedassets0.assets.resS filter=lfs diff=lfs merge=lfs -text
 VRtest/Frameworks/UnityRuntime.framework/UnityRuntime.tar.xz filter=lfs diff=lfs merge=lfs -text
+VRtest/Data/sharedassets0.assets.resS filter=lfs diff=lfs merge=lfs -text
