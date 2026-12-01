@@ -20311,9 +20311,11 @@ struct RotateCamera_t53F504AA88DED82ADEEFFBDF7388D4FF3EFF133F  : public MonoBeha
 struct ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___OriginalBullet;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___yawAngleSyncObject;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___firePoint;
 	float ___bulletSpeed;
 	InputSystem_Actions_tFEDD2E939E5951824063698AC47DB585DDB8BFCD* ___action;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___yawAngleSample;
 };
 struct TextGenerator_t6B84DC798596D3A9944DC346DD453C075EE62366  : public RuntimeObject
 {
@@ -30048,9 +30050,9 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11881[8] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11882[6] = 
 {
 	static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___moveAction)),static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___jumpAction)),static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___controller)),static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___virtualGamepad)),static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___U3CMoveInputU3Ek__BackingField)),static_cast<int32_t>(offsetof(PlayerInputHandler_tAD09C1EF146A9FB9BDEF315722830367DD298518, ___U3CJumpWasPressedThisFrameU3Ek__BackingField)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11883[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11883[6] = 
 {
-	static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___OriginalBullet)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___firePoint)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___bulletSpeed)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___action)),};
+	static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___OriginalBullet)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___yawAngleSyncObject)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___firePoint)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___bulletSpeed)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___action)),static_cast<int32_t>(offsetof(ShotGunBullet_t7BD2D62DDF7A820F8C26EF1B9BEF1D2B7973648C, ___yawAngleSample)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11884[4] = 
 {
 	static_cast<int32_t>(offsetof(Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401, ___heading)),static_cast<int32_t>(offsetof(Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401, ___text)),static_cast<int32_t>(offsetof(Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401, ___linkText)),static_cast<int32_t>(offsetof(Section_t50C894D0A717C2368EBAAE5477D4E8626D0B5401, ___url)),};
