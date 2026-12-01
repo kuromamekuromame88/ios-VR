@@ -217,6 +217,7 @@ class BoxCollider; template <> void RegisterUnityClass<BoxCollider>(const char*)
 class Collider; template <> void RegisterUnityClass<Collider>(const char*);
 class PhysicsManager; template <> void RegisterUnityClass<PhysicsManager>(const char*);
 class Rigidbody; template <> void RegisterUnityClass<Rigidbody>(const char*);
+class SphereCollider; template <> void RegisterUnityClass<SphereCollider>(const char*);
 class Physics2DSettings; template <> void RegisterUnityClass<Physics2DSettings>(const char*);
 class PhysicsCoreProjectSettings2D; template <> void RegisterUnityClass<PhysicsCoreProjectSettings2D>(const char*);
 class Terrain; template <> void RegisterUnityClass<Terrain>(const char*);
@@ -240,7 +241,7 @@ void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 93 non stripped classes
+	//Total: 94 non stripped classes
 	//0. AnimationClip
 	RegisterUnityClass<AnimationClip>("Animation");
 	//1. Animator
@@ -391,41 +392,43 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<PhysicsManager>("Physics");
 	//74. Rigidbody
 	RegisterUnityClass<Rigidbody>("Physics");
-	//75. Physics2DSettings
+	//75. SphereCollider
+	RegisterUnityClass<SphereCollider>("Physics");
+	//76. Physics2DSettings
 	RegisterUnityClass<Physics2DSettings>("Physics2D");
-	//76. PhysicsCoreProjectSettings2D
+	//77. PhysicsCoreProjectSettings2D
 	RegisterUnityClass<PhysicsCoreProjectSettings2D>("PhysicsCore2D");
-	//77. Terrain
+	//78. Terrain
 	RegisterUnityClass<Terrain>("Terrain");
-	//78. TerrainData
+	//79. TerrainData
 	RegisterUnityClass<TerrainData>("Terrain");
-	//79. Font
+	//80. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//80. TextMesh
+	//81. TextMesh
 	RegisterUnityClass<TextRenderingPrivate::TextMesh>("TextRendering");
-	//81. Canvas
+	//82. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//82. CanvasGroup
+	//83. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//83. CanvasRenderer
+	//84. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//84. PanelRenderer
+	//85. PanelRenderer
 	RegisterUnityClass<PanelRenderer>("UIElements");
-	//85. UIAnimationBinder
+	//86. UIAnimationBinder
 	RegisterUnityClass<UIAnimationBinder>("UIElements");
-	//86. UIAnimationClip
+	//87. UIAnimationClip
 	RegisterUnityClass<UIAnimationClip>("UIElements");
-	//87. UIRenderer
+	//88. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//88. VFXManager
+	//89. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//89. VFXRenderer
+	//90. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//90. VisualEffect
+	//91. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//91. VisualEffectAsset
+	//92. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//92. VisualEffectObject
+	//93. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
 
 }
